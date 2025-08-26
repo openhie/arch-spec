@@ -60,3 +60,6 @@ description: >-
 
 ## 
 
+
+## Consent Management
+See the OpenHIE Consent Management subcommunity: https://wiki.ohie.org/display/SUB/Consent+Management+subcommunity
